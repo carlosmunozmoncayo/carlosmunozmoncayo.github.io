@@ -1,7 +1,7 @@
 ---
 title:          "A hyperbolic nonlinear Schrödinger system in multiple spatial dimensions: structure, convergence, and numerical discretization"
 date:           2026-11-02 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "arXiv preprint"
 pub_date:       "2026-11-02"
 abstract: >-
